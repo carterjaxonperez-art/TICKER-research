@@ -1,8 +1,10 @@
-.venv/
+.env
+.env.*
+!.env.example
 __pycache__/
 .pytest_cache/
-outputs/*.xlsx
-outputs/*.csv
-outputs/*.md
-deliverables/*.docx
-deliverables/*.pptx
+.venv/
+.cold-test/
+*.pem
+*.key
+ai-interaction*.json
